@@ -1,50 +1,35 @@
-# Hey, I'm Ayush Kapoor
+# 👋 Hey, I'm Ayush Kapoor
 
-Aspiring Software Engineer, interested in Java, Data Structures, and Cyber Security
-Strong in Java, SQL, Operating Systems, Computer Networks, and SDLC
-Currently seeking internship and entry-level opportunities
-
----
-
-## My Skills
-
-**Languages:** Java, SQL
-**Core Subjects:** Data Structures & Algorithms, Operating Systems, Computer Networks
-**Concepts:** SDLC
+🎯 Aspiring Software Engineer, interested in Java, Data Structures, and Cyber Security
+💡 Strong in Java, SQL, Operating Systems, Computer Networks, and SDLC
+🚀 Currently seeking internship and entry-level opportunities
 
 ---
 
-## Projects
+## 🛠️ My Skills
 
-### Deepfake Image Detection System
-
-Built a DeepFake image detection system using a CNN model with TensorFlow and Keras
-Trained on 80,000+ images for classification
-Performed preprocessing, model training, and evaluation
-
-**Tech:** Python, TensorFlow, Keras
+* 💻 Languages: Java, SQL
+* 🧠 Data Structures & Algorithms
+* ⚙️ Operating Systems
+* 🌐 Computer Networks
+* 🔄 SDLC
 
 ---
 
-### Space Exploration Project
+## 🔥 Projects
 
-Developed backend using Node.js and Express.js
-Integrated NASA APIs for real-time data
-Created RESTful APIs
-
-**Tech:** Node.js, Express.js, React.js
-
----
-
-## Research
-
-Social Engineering: Risks and Countermeasures
+| Project                         | Description                                                                 | Tech                          |
+| ------------------------------- | --------------------------------------------------------------------------- | ----------------------------- |
+| Deepfake Image Detection System | CNN-based model for detecting real vs fake images trained on 80,000+ images | Python, TensorFlow, Keras     |
+| Space Exploration Project       | Backend system with NASA API integration and RESTful services               | Node.js, Express.js, React.js |
 
 ---
 
-## Connect With Me
+## 📫 Connect With Me
 
-**Email:** [1rn22cy007.ayushkapoor@rnsit.ac.in](mailto:1rn22cy007.ayushkapoor@rnsit.ac.in)
-**LinkedIn:** https://linkedin.com/in/your-username
+* 📧 Email: [1rn22cy007.ayushkapoor@rnsit.ac.in](mailto:1rn22cy007.ayushkapoor@rnsit.ac.in)
+* 💼 LinkedIn: https://linkedin.com/in/your-username
 
 ---
+
+Thanks for visiting! Feel free to check out my projects.
