@@ -28,7 +28,9 @@
 ## 📫 Connect With Me
 
 * 📧 Email: [1rn22cy007.ayushkapoor@rnsit.ac.in](mailto:1rn22cy007.ayushkapoor@rnsit.ac.in)
-* 💼 LinkedIn: https://linkedin.com/in/your-username
+* 💼 LinkedIn: www.linkedin.com/in/ayushkapoor01
+
+
 
 ---
 
